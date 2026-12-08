@@ -5,6 +5,6 @@ It also displays saved details based on the selected category and provides an op
 
 ## Output
 
-![Employee Management System Output 1](Output-1.png)
+![Employee Management System Output 1](Outptu-1.png)
 
 ![Employee Management System Output 2](Output-2.png)
