@@ -5,6 +5,6 @@ It also displays saved details based on the selected category and provides an op
 
 ## Output
 
-![Employee Management System Output 1](output-1.webp)
+![Employee Management System Output 1](Output-1.png)
 
-![Employee Management System Output 2](output-2.webp)
+![Employee Management System Output 2](Output-2.png)
