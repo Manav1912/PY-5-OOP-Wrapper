@@ -94,31 +94,27 @@ while True:
             m1.display()
             data.append(m1)
 
-        case 4:
-            print("Choose details to show:")
-            print("1. Person")
-            print("2. Employee")
-            print("3. Manager")
+    elif Choice == 4:
 
-            Choice_2 = int(input("Enter your choice: "))
-            found = False
+        print("Choose details to show:")
+        print("1. Person")
+        print("2. Employee")
+        print("3. Manager")
+        Choice_2 = int(input("Enter your choice: "))
 
-            for obj in data:
-
-                if Choice_2 == 1 and isinstance(obj, Person):
-                    obj.details()
-                    found = True
-
-                elif Choice_2 == 2 and isinstance(obj, Employee):
-                    obj.details()
-                    found = True
-
-                elif Choice_2 == 3 and isinstance(obj, Manager):
-                    obj.details()
-                    found = True
-
-            if found == False:
-                print("Data does not exist or invalid choice.")
+        count = 0
+        for obj in data:
+            if Choice_2 == 1 and type(obj) == Person:
+                obj.details()
+                count += 1
+            elif Choice_2 == 2 and type(obj) == Employee:
+                obj.details()
+                count += 1
+            elif Choice_2 == 3 and type(obj) == Manager:
+                obj.details()
+                count += 1
+        if count == 0:
+            print("Data does not exist or invalid choice.")
 
         case 5:
             break
